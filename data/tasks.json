@@ -1,0 +1,74 @@
+[
+  {
+    "id": "task-101",
+    "title": "Build HTTP server and router with built-in Node.js modules",
+    "subject": "WEB Technologies 2 (Back End)",
+    "deadline": "2026-12-18",
+    "priority": "high",
+    "done": false
+  },
+  {
+    "id": "task-102",
+    "title": "Prepare slides and defense notes for Assignment 1",
+    "subject": "WEB Technologies 2 (Back End)",
+    "deadline": "2026-12-19",
+    "priority": "high",
+    "done": false
+  },
+  {
+    "id": "task-103",
+    "title": "Solve numerical differential equation assignment in MATLAB",
+    "subject": "Computational Mathematics",
+    "deadline": "2026-12-20",
+    "priority": "medium",
+    "done": true
+  },
+  {
+    "id": "task-104",
+    "title": "Implement core data structures and algorithms lab tasks",
+    "subject": "Advanced programming 1",
+    "deadline": "2026-12-21",
+    "priority": "high",
+    "done": false
+  },
+  {
+    "id": "task-105",
+    "title": "Complete processor architecture and instruction set lab",
+    "subject": "Computer Organisation and Architecture",
+    "deadline": "2026-12-22",
+    "priority": "medium",
+    "done": true
+  },
+  {
+    "id": "task-106",
+    "title": "Practice document queries and schema modeling for NoSQL",
+    "subject": "NoSQL Databases",
+    "deadline": "2026-12-23",
+    "priority": "medium",
+    "done": false
+  },
+  {
+    "id": "task-107",
+    "title": "Write and test smart contract assignment for Blockchain",
+    "subject": "Blockchain Technologies 1",
+    "deadline": "2026-12-24",
+    "priority": "low",
+    "done": false
+  },
+  {
+    "id": "task-108",
+    "title": "Finish reading and written assignment for Russian Language",
+    "subject": "Russian Language",
+    "deadline": "2026-12-26",
+    "priority": "low",
+    "done": true
+  },
+  {
+    "id": "12c5658f-8f77-48b8-bb28-0dfd831d7bb3",
+    "title": "Test 400 and 404 responses in Postman for Study Planner",
+    "subject": "WEB Technologies 2 (Back End)",
+    "deadline": "2026-12-14",
+    "priority": "high",
+    "done": false
+  }
+]
