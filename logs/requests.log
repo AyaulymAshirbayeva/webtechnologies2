@@ -1,0 +1,7 @@
+[2026-12-14T08:33:21.375Z] GET / 200 6ms
+[2026-12-14T08:33:21.398Z] GET /style.css 200 1ms
+[2026-12-14T08:33:21.399Z] GET /app.js 200 1ms
+[2026-12-14T08:33:21.425Z] GET /favicon.ico 404 1ms
+[2026-12-14T08:33:21.424Z] GET /api/tasks 200 2ms
+[2026-12-14T08:34:15.279Z] POST /api/tasks 400 2ms
+[2026-12-14T08:34:23.506Z] GET /api/tasks?priority=high 200 3ms

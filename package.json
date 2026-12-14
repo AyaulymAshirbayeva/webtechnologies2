@@ -1,0 +1,22 @@
+{
+  "name": "webtech2",
+  "version": "1.0.0",
+  "description": "Study Planner - WT2 Assignment 1",
+  "main": "server.js",
+  "scripts": {
+"start": "node server.js",
+"dev": "node --watch server.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AyaulymAshirbayeva/webtechnologies2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/AyaulymAshirbayeva/webtechnologies2/issues"
+  },
+  "homepage": "https://github.com/AyaulymAshirbayeva/webtechnologies2#readme"
+}
